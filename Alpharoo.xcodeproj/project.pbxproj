@@ -1,0 +1,756 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4781BF0A2E024E8A001B2B75 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4781BF092E024E8A001B2B75 /* WidgetKit.framework */; };
+		4781BF0C2E024E8A001B2B75 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4781BF0B2E024E8A001B2B75 /* SwiftUI.framework */; };
+		4781BF1D2E024E8B001B2B75 /* AlpharooWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4781BF072E024E8A001B2B75 /* AlpharooWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4781BE622E00533E001B2B75 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4781BE4C2E00533C001B2B75 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4781BE532E00533C001B2B75;
+			remoteInfo = Alpharoo;
+		};
+		4781BE6C2E00533E001B2B75 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4781BE4C2E00533C001B2B75 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4781BE532E00533C001B2B75;
+			remoteInfo = Alpharoo;
+		};
+		4781BF1B2E024E8B001B2B75 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4781BE4C2E00533C001B2B75 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4781BF062E024E8A001B2B75;
+			remoteInfo = AlpharooWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4781BF1E2E024E8B001B2B75 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4781BF1D2E024E8B001B2B75 /* AlpharooWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		4781BE542E00533C001B2B75 /* Alpharoo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Alpharoo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4781BE612E00533E001B2B75 /* AlpharooTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AlpharooTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4781BE6B2E00533E001B2B75 /* AlpharooUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AlpharooUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4781BF072E024E8A001B2B75 /* AlpharooWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AlpharooWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4781BF092E024E8A001B2B75 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		4781BF0B2E024E8A001B2B75 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		2A94056C2E0B343B00FFB773 /* Exceptions for "Alpharoo" folder in "Alpharoo" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 4781BE532E00533C001B2B75 /* Alpharoo */;
+		};
+		4781BF212E024E8B001B2B75 /* Exceptions for "AlpharooWidget" folder in "AlpharooWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 4781BF062E024E8A001B2B75 /* AlpharooWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		4781BE562E00533C001B2B75 /* Alpharoo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				2A94056C2E0B343B00FFB773 /* Exceptions for "Alpharoo" folder in "Alpharoo" target */,
+			);
+			path = Alpharoo;
+			sourceTree = "<group>";
+		};
+		4781BE642E00533E001B2B75 /* AlpharooTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AlpharooTests;
+			sourceTree = "<group>";
+		};
+		4781BE6E2E00533E001B2B75 /* AlpharooUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AlpharooUITests;
+			sourceTree = "<group>";
+		};
+		4781BF0D2E024E8A001B2B75 /* AlpharooWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4781BF212E024E8B001B2B75 /* Exceptions for "AlpharooWidget" folder in "AlpharooWidgetExtension" target */,
+			);
+			path = AlpharooWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4781BE512E00533C001B2B75 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4781BE5E2E00533E001B2B75 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4781BE682E00533E001B2B75 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4781BF042E024E8A001B2B75 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4781BF0C2E024E8A001B2B75 /* SwiftUI.framework in Frameworks */,
+				4781BF0A2E024E8A001B2B75 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4781BE4B2E00533C001B2B75 = {
+			isa = PBXGroup;
+			children = (
+				4781BE562E00533C001B2B75 /* Alpharoo */,
+				4781BE642E00533E001B2B75 /* AlpharooTests */,
+				4781BE6E2E00533E001B2B75 /* AlpharooUITests */,
+				4781BF0D2E024E8A001B2B75 /* AlpharooWidget */,
+				4781BF082E024E8A001B2B75 /* Frameworks */,
+				4781BE552E00533C001B2B75 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4781BE552E00533C001B2B75 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4781BE542E00533C001B2B75 /* Alpharoo.app */,
+				4781BE612E00533E001B2B75 /* AlpharooTests.xctest */,
+				4781BE6B2E00533E001B2B75 /* AlpharooUITests.xctest */,
+				4781BF072E024E8A001B2B75 /* AlpharooWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4781BF082E024E8A001B2B75 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4781BF092E024E8A001B2B75 /* WidgetKit.framework */,
+				4781BF0B2E024E8A001B2B75 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4781BE532E00533C001B2B75 /* Alpharoo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4781BE752E00533E001B2B75 /* Build configuration list for PBXNativeTarget "Alpharoo" */;
+			buildPhases = (
+				4781BE502E00533C001B2B75 /* Sources */,
+				4781BE512E00533C001B2B75 /* Frameworks */,
+				4781BE522E00533C001B2B75 /* Resources */,
+				4781BF1E2E024E8B001B2B75 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4781BF1C2E024E8B001B2B75 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4781BE562E00533C001B2B75 /* Alpharoo */,
+			);
+			name = Alpharoo;
+			packageProductDependencies = (
+			);
+			productName = Alpharoo;
+			productReference = 4781BE542E00533C001B2B75 /* Alpharoo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4781BE602E00533E001B2B75 /* AlpharooTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4781BE782E00533E001B2B75 /* Build configuration list for PBXNativeTarget "AlpharooTests" */;
+			buildPhases = (
+				4781BE5D2E00533E001B2B75 /* Sources */,
+				4781BE5E2E00533E001B2B75 /* Frameworks */,
+				4781BE5F2E00533E001B2B75 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4781BE632E00533E001B2B75 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4781BE642E00533E001B2B75 /* AlpharooTests */,
+			);
+			name = AlpharooTests;
+			packageProductDependencies = (
+			);
+			productName = AlpharooTests;
+			productReference = 4781BE612E00533E001B2B75 /* AlpharooTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4781BE6A2E00533E001B2B75 /* AlpharooUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4781BE7B2E00533E001B2B75 /* Build configuration list for PBXNativeTarget "AlpharooUITests" */;
+			buildPhases = (
+				4781BE672E00533E001B2B75 /* Sources */,
+				4781BE682E00533E001B2B75 /* Frameworks */,
+				4781BE692E00533E001B2B75 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4781BE6D2E00533E001B2B75 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4781BE6E2E00533E001B2B75 /* AlpharooUITests */,
+			);
+			name = AlpharooUITests;
+			packageProductDependencies = (
+			);
+			productName = AlpharooUITests;
+			productReference = 4781BE6B2E00533E001B2B75 /* AlpharooUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		4781BF062E024E8A001B2B75 /* AlpharooWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4781BF222E024E8B001B2B75 /* Build configuration list for PBXNativeTarget "AlpharooWidgetExtension" */;
+			buildPhases = (
+				4781BF032E024E8A001B2B75 /* Sources */,
+				4781BF042E024E8A001B2B75 /* Frameworks */,
+				4781BF052E024E8A001B2B75 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4781BF0D2E024E8A001B2B75 /* AlpharooWidget */,
+			);
+			name = AlpharooWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = AlpharooWidgetExtension;
+			productReference = 4781BF072E024E8A001B2B75 /* AlpharooWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4781BE4C2E00533C001B2B75 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					4781BE532E00533C001B2B75 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					4781BE602E00533E001B2B75 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 4781BE532E00533C001B2B75;
+					};
+					4781BE6A2E00533E001B2B75 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 4781BE532E00533C001B2B75;
+					};
+					4781BF062E024E8A001B2B75 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = 4781BE4F2E00533C001B2B75 /* Build configuration list for PBXProject "Alpharoo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4781BE4B2E00533C001B2B75;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4781BE552E00533C001B2B75 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4781BE532E00533C001B2B75 /* Alpharoo */,
+				4781BE602E00533E001B2B75 /* AlpharooTests */,
+				4781BE6A2E00533E001B2B75 /* AlpharooUITests */,
+				4781BF062E024E8A001B2B75 /* AlpharooWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4781BE522E00533C001B2B75 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4781BE5F2E00533E001B2B75 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4781BE692E00533E001B2B75 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4781BF052E024E8A001B2B75 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4781BE502E00533C001B2B75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4781BE5D2E00533E001B2B75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4781BE672E00533E001B2B75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4781BF032E024E8A001B2B75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4781BE632E00533E001B2B75 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4781BE532E00533C001B2B75 /* Alpharoo */;
+			targetProxy = 4781BE622E00533E001B2B75 /* PBXContainerItemProxy */;
+		};
+		4781BE6D2E00533E001B2B75 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4781BE532E00533C001B2B75 /* Alpharoo */;
+			targetProxy = 4781BE6C2E00533E001B2B75 /* PBXContainerItemProxy */;
+		};
+		4781BF1C2E024E8B001B2B75 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4781BF062E024E8A001B2B75 /* AlpharooWidgetExtension */;
+			targetProxy = 4781BF1B2E024E8B001B2B75 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4781BE732E00533E001B2B75 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = QXK7R2TY4W;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4781BE742E00533E001B2B75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = QXK7R2TY4W;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4781BE762E00533E001B2B75 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VBMU6S3C4T;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Alpharoo/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = AppleAcademy.Alpharoo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4781BE772E00533E001B2B75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VBMU6S3C4T;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Alpharoo/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = AppleAcademy.Alpharoo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4781BE792E00533E001B2B75 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QXK7R2TY4W;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = AppleAcademy.AlpharooTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Alpharoo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Alpharoo";
+			};
+			name = Debug;
+		};
+		4781BE7A2E00533E001B2B75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QXK7R2TY4W;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = AppleAcademy.AlpharooTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Alpharoo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Alpharoo";
+			};
+			name = Release;
+		};
+		4781BE7C2E00533E001B2B75 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QXK7R2TY4W;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = AppleAcademy.AlpharooUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Alpharoo;
+			};
+			name = Debug;
+		};
+		4781BE7D2E00533E001B2B75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QXK7R2TY4W;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = AppleAcademy.AlpharooUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Alpharoo;
+			};
+			name = Release;
+		};
+		4781BF1F2E024E8B001B2B75 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VBMU6S3C4T;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AlpharooWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AlpharooWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = AppleAcademy.Alpharoo.AlpharooWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4781BF202E024E8B001B2B75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VBMU6S3C4T;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AlpharooWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AlpharooWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = AppleAcademy.Alpharoo.AlpharooWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4781BE4F2E00533C001B2B75 /* Build configuration list for PBXProject "Alpharoo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4781BE732E00533E001B2B75 /* Debug */,
+				4781BE742E00533E001B2B75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4781BE752E00533E001B2B75 /* Build configuration list for PBXNativeTarget "Alpharoo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4781BE762E00533E001B2B75 /* Debug */,
+				4781BE772E00533E001B2B75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4781BE782E00533E001B2B75 /* Build configuration list for PBXNativeTarget "AlpharooTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4781BE792E00533E001B2B75 /* Debug */,
+				4781BE7A2E00533E001B2B75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4781BE7B2E00533E001B2B75 /* Build configuration list for PBXNativeTarget "AlpharooUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4781BE7C2E00533E001B2B75 /* Debug */,
+				4781BE7D2E00533E001B2B75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4781BF222E024E8B001B2B75 /* Build configuration list for PBXNativeTarget "AlpharooWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4781BF1F2E024E8B001B2B75 /* Debug */,
+				4781BF202E024E8B001B2B75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4781BE4C2E00533C001B2B75 /* Project object */;
+}
